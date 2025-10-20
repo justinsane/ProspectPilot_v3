@@ -21,8 +21,8 @@ class PerplexityService:
     async def query_sec(self, query: str) -> str:
         """Query Perplexity API with SEC search mode"""
         payload = {
-            # "model": "sonar-pro",
-             "model": "sonar",
+            "model": "sonar-pro",
+            #  "model": "sonar",
             "messages": [{"role": "user", "content": query}],
             "search_mode": "sec"
         }
